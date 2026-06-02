@@ -1,0 +1,17 @@
+﻿venv/
+__pycache__/
+*.pyc
+data.db
+uploads/chat/*
+uploads/models/*
+uploads/temp/*
+backups/
+flask_session/
+.env
+*.log
+backup_*/
+cloudflared*
+ngrok*
+cf*
+*.bak
+*.bak2
